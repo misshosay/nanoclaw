@@ -1,0 +1,5 @@
+# Ensure shell scripts always use LF line endings on all platforms
+*.sh text eol=lf
+
+# Normalise all other text files to LF in the repo; checkout uses platform default
+* text=auto
